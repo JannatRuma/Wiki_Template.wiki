@@ -42,5 +42,5 @@
 - [Contact](https://github.com/JannatRuma/Wiki_Template/wiki/Contact)
 
 # Acknowledgement
-- [Recommended Resources](https://github.com/JannatRuma/Wiki_Template/wiki/Recommended-Resources)
 - [Reference](https://github.com/JannatRuma/Wiki_Template/wiki/Recommended-Resources)
+- [Recommended Resources](https://github.com/JannatRuma/Wiki_Template/wiki/Recommended-Resources)
