@@ -8,23 +8,25 @@
 - Configuration
 
 # Running Wiki
-## Packages
-## Compiling
-## Release
+- Packages
+- Compiling
+- Release
 
 # Documentation
-## User Manual
-## Developer Guide
-## License
-## FAQ
+- User Manual
+- Developer Guide
+- License
+- FAQ
 
 # Issues
-## Report Generated Issues
-## Report Crashes
-## Report Bugs
+- Report Generated Issues
+- Report Crashes
+- Report Bugs
 
 # Advanced
-
-## Performance tuning
-# Profiling 
+- Performance tuning
+- Profiling 
   
+# Contact
+
+# Acknowledgement
