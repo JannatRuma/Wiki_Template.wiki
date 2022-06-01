@@ -18,14 +18,14 @@
 - Developer Guide
 - License
 - FAQ
-- [Team](./01-team)                                   
-- [Onboarding](./02-onboarding)                         
-- [Architecture](./04-architecture)                     
-- [Design Docs](./05-design-docs)                       
-- [Development Process](./03-development-process)      
-- [Code Review Process](./06-code-review-process)      
-- [Delivery Metrics](./07-delivery-metrics)             
-- [Release and Deployment](./08-release-and-deployment) 
+- [Team](./team)                                   
+- [Onboarding](./onboarding)                         
+- [Architecture](./architecture)                     
+- [Design Docs](./design-docs)                       
+- [Development Process](./development-process)      
+- [Code Review Process](./code-review-process)      
+- [Delivery Metrics](./delivery-metrics)             
+- [Release and Deployment](./release-and-deployment) 
 
 
 # Issues
