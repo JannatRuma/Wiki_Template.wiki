@@ -3,9 +3,9 @@
 # Introduction
 
 # Getting Started
-## Pre-requisites
-## Installation and Setup
-## Configuration
+- Pre-requisites
+- Installation and Setup
+- Configuration
 
 # Running Wiki
 ## Packages
