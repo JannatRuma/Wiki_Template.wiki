@@ -7,12 +7,12 @@
 # Getting Started
 - [Pre-requisites](./pre-requisites)
 - [Installation and Setup](./installation-setup)
-- [Configuration] (./configuration)
+- [Configuration](./configuration)
 
 # Running Wiki
 - [Packages](./packages)
-- [Compiling]
-- [Release]
+- [Compiling](./compiling)
+- [Release](./release)
 
 # Documentation
 - [User Manual](./user-manual)
