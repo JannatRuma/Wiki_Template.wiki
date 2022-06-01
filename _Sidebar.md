@@ -1,24 +1,24 @@
 # Content
 
 # Overview
-- [Introduction](https://github.com/JannatRuma/Wiki_Template/wiki)
-- [Feature](https://github.com/JannatRuma/Wiki_Template/wiki)
+- [Introduction](https://github.com/JannatRuma/Wiki_Template/wiki/Overview)
+- [Feature](https://github.com/JannatRuma/Wiki_Template/wiki/Overview)
 
 # Getting Started
-- Pre-requisites
-- Installation and Setup
-- Configuration
+- [Pre-requisites](./pre-requisites)
+- [Installation and Setup](./installation-setup)
+- [Configuration] (./configuration)
 
 # Running Wiki
-- Packages
-- Compiling
-- Release
+- [Packages](./packages)
+- [Compiling]
+- [Release]
 
 # Documentation
-- User Manual
-- Developer Guide
-- License
-- FAQ
+- [User Manual](./user-manual)
+- [Developer Guide](./developer-guide)
+- [License](./license)
+- [FAQ](./faq)
 - [Team](./team)                                   
 - [Onboarding](./onboarding)                         
 - [Architecture](./architecture)                     
@@ -30,13 +30,13 @@
 
 
 # Issues
-- Report Generated Issues
-- Report Crashes
-- Report Bugs
+- [Report Generated Issues](./generated-issues)
+- [Report Crashes](./crashes)
+- [Report Bugs](./bugs)
 
 # Advanced
-- Performance tuning
-- Profiling 
+- [Performance tuning](./performance-tuning)
+- [Profiling](./profiling)
   
 # Contact
 - [Contact](https://github.com/JannatRuma/Wiki_Template/wiki/Contact)
