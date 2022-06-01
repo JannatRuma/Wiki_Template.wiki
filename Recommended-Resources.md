@@ -1,7 +1,7 @@
-# Reference
+## Reference
 - 
 
-# Recommended Resourse
+## Recommended Resourse
 Use this space to list resources you find helpful and would like to give credit to. I've included a few of my favorites to kick things off!
 
 * [Choose an Open Source License](https://choosealicense.com)
